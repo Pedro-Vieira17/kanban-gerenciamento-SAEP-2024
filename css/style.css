@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.cabeçalho {
+    background-color: #007bff; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+}
+
+.cabeçalho h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.cabeçalho nav {
+    display: flex;
+    gap: 20px; 
+}
+
+.cabeçalho nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+
+.cabeçalho nav a:hover {
+    opacity: 0.8;
+}
+
+.botao{
+    background-color: #007bff;
+    font-family: Arial, sans-serif;
+    color: white;
+    border: 1px solid #0056b3;
+}
